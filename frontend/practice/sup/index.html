@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign Up | Trailhead</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="page">
+    <section class="hero">
+      <div class="brand">
+        <svg class="logo" viewBox="0 0 32 32" aria-hidden="true">
+          <path d="M2 27 12 8l6 10 3-5 9 14z" fill="currentColor"/>
+        </svg>
+        <span class="brand-name">Trailhead</span>
+      </div>
+      <p class="quote">The best view comes after the hardest climb.</p>
+    </section>
+
+    <section class="signup">
+      <div class="signup-inner">
+        <h1>Let's get you on the trail</h1>
+        <p class="lead">Create a free account to save routes and track every summit.</p>
+
+        <form action="#" method="post" id="signup-form">
+          <h2 class="section-title">About you</h2>
+          <div class="grid">
+            <div class="field">
+              <label for="first-name">First name</label>
+              <input type="text" id="first-name" name="first_name" autocomplete="given-name" placeholder=" " required>
+            </div>
+            <div class="field">
+              <label for="last-name">Last name</label>
+              <input type="text" id="last-name" name="last_name" autocomplete="family-name" placeholder=" " required>
+            </div>
+            <div class="field">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" autocomplete="email" placeholder=" " required>
+            </div>
+            <div class="field">
+              <label for="phone">Phone number</label>
+              <input type="tel" id="phone" name="phone" autocomplete="tel"
+                     pattern="[0-9+()\-\s]{7,}" placeholder="e.g. 416-555-0123">
+            </div>
+          </div>
+
+          <h2 class="section-title">Secure your account</h2>
+          <div class="grid">
+            <div class="field">
+              <label for="password">Password</label>
+              <input type="password" id="password" name="password" autocomplete="new-password" placeholder=" "
+                     minlength="8" required>
+              <small>At least 8 characters.</small>
+            </div>
+            <div class="field">
+              <label for="confirm-password">Confirm password</label>
+              <input type="password" id="confirm-password" name="confirm_password"
+                     autocomplete="new-password" placeholder=" " required>
+              <small id="match-msg" role="status"></small>
+            </div>
+          </div>
+
+          <button type="submit">Create account</button>
+          <p class="login">Already have an account? <a href="#">Log in</a></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    const pw = document.getElementById('password');
+    const confirmPw = document.getElementById('confirm-password');
+    const msg = document.getElementById('match-msg');
+
+    function checkMatch() {
+      if (confirmPw.value && pw.value !== confirmPw.value) {
+        confirmPw.setCustomValidity('Passwords do not match.');
+        msg.textContent = 'Passwords do not match.';
+      } else {
+        confirmPw.setCustomValidity('');
+        msg.textContent = '';
+      }
+    }
+    pw.addEventListener('input', checkMatch);
+    confirmPw.addEventListener('input', checkMatch);
+  </script>
+</body>
+</html>

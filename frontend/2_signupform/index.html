@@ -8,6 +8,7 @@
 </head>
 <body>
     <main>
+        <!-- Left Section -->
         <div class="side-container">
             <img class="side-image" src="./resources/sideimage.jpg" alt=""/>
             <div class="side-logo">
@@ -15,6 +16,36 @@
                 <h1>Odin</h1>
             </div>
             <p class="side-credit">Photo by Halie West on <a href="https://unsplash.com/photos/green-leaf-plant-in-close-up-photography-25xggax4bSA" target="_blank">Unsplash</a></p>
+        </div>
+        
+        <!-- Right Section -->
+        <div class="main-container">
+            <div class="promo">
+                <p>
+                    This is not a real online service! You know you need something like this in your life to help you
+                    realize your deepest dreams. Sign up <em>now</em> to get started.
+                </p>
+                <p>
+                    You <em>know</em> you want to.
+                </p>
+            </div>
+            
+            <form action="#" method="post" id="account-form">
+                <div class="user-input">
+                    <p>Let's do this!</p>
+                    <div class="field"><label for="first_name">First Name</label><input type="text" name="first_name" id="first_name"></div>
+                    <div class="field"><label for="last_name">Last Name</label><input type="text" name="last_name" id="last_name"></div>
+                    <div class="field"><label for="email">Email</label><input type="email" name="email" id="email"></div>
+                    <div class="field"><label for="phone_number">Phone Number</label><input type="tel" name="phone_number" id="phone_number"></div>
+                    <div class="field"><label for="pwd">Password</label><input type="password" name="pwd" id="pwd"></div>
+                    <div class="field"><label for="con_pwd">Confirm Password</label><input type="password" name="con_pwd" id="con_pwd"></div>
+                </div>
+            </form>
+
+            <div class="form-actions">
+                <button type="submit" form="account-form">Create Account</button>
+                <p>Already have an account? <a href="#">Log in</a></p>
+            </div>
         </div>
     </main>
 </body>

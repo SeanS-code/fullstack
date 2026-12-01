@@ -56,13 +56,14 @@ h1, h2, h3, h4, h5, h6 {
 /* Imports */
 @font-face {
   font-family: norse;
-  src: url(./resources/fonts/Norsebold.otf);
+  src: url(./resources/fonts/Norsebold.otf) format("opentype");
+  font-display: swap;
 }
 
 
 /* Generic Selectors */
 body {
-  font-family: 'Times New Roman', Times, serif;
+  font-family: 'Roboto', 'Times New Roman', Times, serif;
 }
 
 main {
@@ -73,22 +74,7 @@ main {
 /* Left Section */
 .side-container {
   position: relative;
-  flex: 0 0 30%;
-}
-
-.side-credit {
-  position: absolute;
-  bottom: 1rem;
-  left: 0;
-  right: 0;
-
-  text-align: center;
-  color: white;
-  text-shadow: 0 1px 3px rgb(0 0 0 / 0.6);
-}
-
-.side-credit a {
-  color: inherit;
+  flex: 0 0 40%;
 }
 
 .side-image {
@@ -121,4 +107,93 @@ main {
   letter-spacing: 0.1em;
   font-family: norse, 'Times New Roman', Times, serif;
   font-size: 5rem;
+}
+
+.side-credit {
+  position: absolute;
+  bottom: 1rem;
+  left: 0;
+  right: 0;
+
+  text-align: center;
+  color: white;
+  text-shadow: 0 1px 3px rgb(0 0 0 / 0.6);
+}
+
+.side-credit a {
+  color: inherit;
+}
+
+/* Right Section */
+.main-container {
+  position: relative;
+  flex: 0 0 60%;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+
+  gap: 3rem;
+  background-color: #F9FAFB;
+}
+
+.promo {
+  padding: 0 2rem;   
+  font-size: 26px;
+  font-weight: lighter;
+}
+
+#account-form {
+  padding: 2rem;
+  box-shadow: 0 4px 8px #cbc7c5;
+  background-color: white;
+}
+
+.user-input {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem 2rem;
+}
+
+.user-input > p {
+  flex: 0 0 100%;
+  font-size: 26px;
+  font-weight: lighter;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: .35rem;
+  flex: 0 0 calc(50% - 10rem);
+}
+
+input {
+  margin-top: 4px;
+  border: 2px solid #ebe7e5;
+  border-radius: 4px;
+  padding: 0.3rem;
+  width: 272px;
+  font-size: 1rem;
+  text-transform: initial;
+}
+
+.form-actions {
+  padding-left: 3rem;
+}
+
+.form-actions button {
+  padding: 12px 48px;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  background-color: #596D48;
+
+  text-transform: capitalize;
+  font-size: large;
+  font-weight: 500;
+}
+
+.form-actions p {
+  padding-top: 48px;
 }
